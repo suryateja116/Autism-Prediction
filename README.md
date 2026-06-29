@@ -2,6 +2,9 @@
 
 This project focuses on predicting Autism Spectrum Disorder (ASD) in adults using Machine Learning techniques. It utilizes data from the UCI Machine Learning Repository and aims to develop an efficient and accurate early screening tool for adult autism detection.
 
+Live Demo: https://asd-in-adults-prediction.onrender.com/
+
+
 ---
 
 ## Overview
